@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_dark">#0A0A0A</color>
+    <color name="gold_accent">#C9A84C</color>
+    <color name="text_primary">#F5F5F0</color>
+    <color name="text_secondary">#9A9A8A</color>
+    <color name="card_bg">#161616</color>
+    <color name="divider">#2A2A2A</color>
+</resources>
